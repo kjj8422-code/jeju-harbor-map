@@ -6,12 +6,13 @@
       "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287151",
       "affects": "① 금어기·금지체장 표 전체",
       "priority": "high",
-      "status": "ok",
+      "status": "error",
       "hash": "fb59843b11a2060e6c56a6670f491c367956f56aadf32494fad799aea5317ee7",
       "length": 1919,
       "lastCheckedAt": "2026-12-16",
       "lastChangedAt": "2026-11-18",
-      "failCount": 0
+      "failCount": 1,
+      "error": "fetch failed"
     },
     "fisheries-enforcement-rule": {
       "label": "수산자원관리법 시행규칙 (비어업인 사용 가능 어구 별표1 포함)",
@@ -54,11 +55,11 @@
       "url": "https://www.mof.go.kr/doc/ko/selectDocList.do?menuSeq=971&bbsSeq=10",
       "affects": "금어기 고시 변경·항포구 물놀이 금지법 시행 관련 발표",
       "priority": "medium",
-      "status": "ok",
-      "hash": "8d7ae5dd51c5bd840a3e7716b1410eb1dcf4daffd66887de420b9ad5ff04108e",
-      "length": 149,
+      "status": "changed",
+      "hash": "4dda758b029250b938202f23a37973b1a93b65fe4d5e9c3e45fbb792edbf6196",
+      "length": 63,
       "lastCheckedAt": "2026-12-16",
-      "lastChangedAt": "2026-12-13",
+      "lastChangedAt": "2026-12-16",
       "failCount": 0
     },
     "jeju-notice": {
