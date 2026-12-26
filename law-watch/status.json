@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-26",
   "sources": {
     "fisheries-decree": {
       "label": "수산자원관리법 시행령 (금어기·금지체장 별표2의 모법)",
@@ -9,9 +9,9 @@
       "status": "error",
       "hash": "15e11b17725c9f62989035a8a6bae42e3a7f0a4bec8c6a6d8288c191eb96dfad",
       "length": 1920,
-      "lastCheckedAt": "2026-12-25",
+      "lastCheckedAt": "2026-12-26",
       "lastChangedAt": "2026-12-24",
-      "failCount": 1,
+      "failCount": 2,
       "error": "fetch failed"
     },
     "fisheries-enforcement-rule": {
@@ -19,52 +19,48 @@
       "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=262229",
       "affects": "③ 추천장비 탭의 금지장비 안내",
       "priority": "high",
-      "status": "error",
+      "status": "ok",
       "hash": "da9bb44fd8a02591eebc72102eef921632adfed6a07730b4a1d16dfc0a3913b3",
       "length": 1931,
-      "lastCheckedAt": "2026-12-25",
+      "lastCheckedAt": "2026-12-26",
       "lastChangedAt": "2026-12-24",
-      "failCount": 1,
-      "error": "fetch failed"
+      "failCount": 0
     },
     "underwater-leisure-rule": {
       "label": "수중레저활동의 안전 및 활성화 등에 관한 법률 시행규칙",
       "url": "https://law.go.kr/LSW/lsInfoP.do?lsiSeq=194016",
       "affects": "② 야간 해루질 안전기준(야간 금지시간·안전관리요원 배치 기준)",
       "priority": "high",
-      "status": "error",
+      "status": "ok",
       "hash": "106ab6eede0beee4b014c85d33d3d90d722650b441f10839fbbc22175a36afda",
       "length": 2003,
-      "lastCheckedAt": "2026-12-25",
+      "lastCheckedAt": "2026-12-26",
       "lastChangedAt": "2026-12-24",
-      "failCount": 1,
-      "error": "fetch failed"
+      "failCount": 0
     },
     "fipa-jeju-village-harbors": {
       "label": "한국어촌어항공단 정주어항 현황(제주)",
       "url": "https://www.fipa.or.kr/fipa/pgm/i-248/fixed/front/list.do?searchCl1=17",
       "affects": "④ 어항구역 지도의 어촌정주어항 46곳 목록",
       "priority": "medium",
-      "status": "error",
+      "status": "ok",
       "hash": "aed2bbf1f3124c880d8c5b4ddd17cf2c976e4e284461f94771d28b471ecc6286",
       "length": 2853,
-      "lastCheckedAt": "2026-12-25",
+      "lastCheckedAt": "2026-12-26",
       "lastChangedAt": "2026-10-14",
-      "failCount": 1,
-      "error": "fetch failed"
+      "failCount": 0
     },
     "mof-press": {
       "label": "해양수산부 보도자료 목록",
       "url": "https://www.mof.go.kr/doc/ko/selectDocList.do?menuSeq=971&bbsSeq=10",
       "affects": "금어기 고시 변경·항포구 물놀이 금지법 시행 관련 발표",
       "priority": "medium",
-      "status": "error",
+      "status": "ok",
       "hash": "5671b400294dac84029ba35b98ccc136189d45feb24e6cfa64abc00aea7eb756",
       "length": 126,
-      "lastCheckedAt": "2026-12-25",
+      "lastCheckedAt": "2026-12-26",
       "lastChangedAt": "2026-12-24",
-      "failCount": 1,
-      "error": "fetch failed"
+      "failCount": 0
     },
     "jeju-notice": {
       "label": "제주특별자치도 보도자료·공고",
@@ -74,7 +70,7 @@
       "status": "ok",
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "length": 0,
-      "lastCheckedAt": "2026-12-25",
+      "lastCheckedAt": "2026-12-26",
       "lastChangedAt": "2026-12-22",
       "failCount": 0
     }
