@@ -1,17 +1,18 @@
 {
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "sources": {
     "fisheries-decree": {
       "label": "수산자원관리법 시행령 (금어기·금지체장 별표2의 모법)",
       "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287151",
       "affects": "① 금어기·금지체장 표 전체",
       "priority": "high",
-      "status": "ok",
+      "status": "error",
       "hash": "15e11b17725c9f62989035a8a6bae42e3a7f0a4bec8c6a6d8288c191eb96dfad",
       "length": 1920,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "lastChangedAt": "2026-12-24",
-      "failCount": 0
+      "failCount": 1,
+      "error": "fetch failed"
     },
     "fisheries-enforcement-rule": {
       "label": "수산자원관리법 시행규칙 (비어업인 사용 가능 어구 별표1 포함)",
@@ -21,7 +22,7 @@
       "status": "ok",
       "hash": "da9bb44fd8a02591eebc72102eef921632adfed6a07730b4a1d16dfc0a3913b3",
       "length": 1931,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "lastChangedAt": "2026-12-24",
       "failCount": 0
     },
@@ -33,7 +34,7 @@
       "status": "ok",
       "hash": "106ab6eede0beee4b014c85d33d3d90d722650b441f10839fbbc22175a36afda",
       "length": 2003,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "lastChangedAt": "2026-12-24",
       "failCount": 0
     },
@@ -42,10 +43,10 @@
       "url": "https://www.fipa.or.kr/fipa/pgm/i-248/fixed/front/list.do?searchCl1=17",
       "affects": "④ 어항구역 지도의 어촌정주어항 46곳 목록",
       "priority": "medium",
-      "status": "changed",
+      "status": "ok",
       "hash": "f301a735ee9fe84f0a88732cde746f5585e939b6804763fbccfbb0f8c153307e",
       "length": 2862,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "lastChangedAt": "2026-12-31",
       "failCount": 0
     },
@@ -54,10 +55,10 @@
       "url": "https://www.mof.go.kr/doc/ko/selectDocList.do?menuSeq=971&bbsSeq=10",
       "affects": "금어기 고시 변경·항포구 물놀이 금지법 시행 관련 발표",
       "priority": "medium",
-      "status": "changed",
+      "status": "ok",
       "hash": "16d33ffc98f1e9326c09d1f6bbaeeec801c93b7b147e1653b7355b885308bb6d",
       "length": 174,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "lastChangedAt": "2026-12-31",
       "failCount": 0
     },
@@ -69,7 +70,7 @@
       "status": "ok",
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "length": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "lastChangedAt": "2026-12-22",
       "failCount": 0
     }
